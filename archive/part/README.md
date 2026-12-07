@@ -1,6 +1,6 @@
 # Archive 总览
 
-本目录沉淀本次 `PartDesignExample / Body -> Body001` 实测中可复用的流程与坑点，供后续建模任务参考。
+本目录沉淀 `PartDesignExample / Body -> Body001` 实测中可复用的流程与坑点，供后续建模任务参考。
 
 * `01-process.md`：运行时完整流程说明，从检查到校验的先后关系
 * `02-pitfalls.md`：运行时发现的 MCP 与 FreeCAD 接口坑点及处理思路
