@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:/source/freecad-mcp",
+        "run",
+        "freecad-mcp"
+      ],
+      "timeout": 1300,
+      "exposure": "direct",
+      "description": "Control FreeCAD via RPC :9875 for CAD modeling, FEM and screenshots"
+    }
+  }
+}

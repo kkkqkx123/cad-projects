@@ -1,0 +1,21 @@
+# inspection overview - run via mcp execute_code
+doc = FreeCAD.getDocument("PartDesignExample")
+body = doc.getObject("Body")
+b001 = doc.getObject("Body001")
+print("== BODY ==")
+print(f"Name={body.Name} Label={body.Label} Type={body.TypeId}")
+print(f"Placement={body.Placement} AllowCompound={body.AllowCompound}")
+print(f"Origin={body.Origin.Name} BaseFeature={body.BaseFeature} Tip={body.Tip.Name if body.Tip else None}")
+print("Group:", [(f.Name, f.TypeId) for f in body.Group])
+print("Shape stats: Vol=%.3f Area=%.3f Faces=%d Edges=%d Verts=%d" % (body.Shape.Volume, body.Shape.Area, len(body.Shape.Faces), len(body.Shape.Edges), len(body.Shape.Vertexes)))
+print()
+print("== BODY001 ==")
+print(f"Name={b001.Name} Label={b001.Label} Origin={b001.Origin.Name} Tip={b001.Tip} Group={b001.Group}")
+print()
+print("== ORIGIN Body.Origin ==")
+for f in body.Origin.OriginFeatures:
+    print(f" {f.Name} {f.TypeId} Label={f.Label} Placement={f.Placement} Role={f.Role if hasattr(f,'Role') else ''}")
+print()
+print("== ORIGIN Body001.Origin002 ==")
+for f in b001.Origin.OriginFeatures:
+    print(f" {f.Name} {f.TypeId} Label={f.Label} Placement={f.Placement} Role={f.Role if hasattr(f,'Role') else ''}")
