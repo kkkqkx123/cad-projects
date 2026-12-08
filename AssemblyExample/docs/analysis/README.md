@@ -11,6 +11,7 @@
 * `03-parts.md`：零件几何实现
 * `04-links.md`：链接实例实现
 * `05-joints.md`：约束关系与求解链
+* `06-bucket-construction.md`：铲斗实测数与钣金焊件推断示例
 
 核心结论：
 
